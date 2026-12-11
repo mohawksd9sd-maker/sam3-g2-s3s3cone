@@ -1,0 +1,5 @@
+# vendor/
+
+These modules are copies of Shawn Dykes's earlier SAM-3 check code: a subset of the code/ directory of the published flag-cone release (github.com/mohawksd9sd-maker/sam3-g2-flagcone, tag v1.0.0, commit c846c45), kept so that `checks/s3s3_pencil_check.py` runs stand-alone. They are the sp(2) helpers (`vendor/lib/sp2_tools.py`), the G₂ pointwise algebra and mode-scan helpers (`cp3_mode_scan`, `cp3_order2`, `vendor/cp3_order4/core137e.py`), the pencil and identity-row machinery (`vendor/all_orders/alllevels146.py`) and the homogeneous-space helpers (`vendor/flag_tip_mode/flag145.py`), which the S³×S³ geometry `checks/s3s3_165.py` builds on.
+
+Every file under `vendor/` other than this README and `SHA256SUMS` is byte-identical to the file with the same relative path under code/ in the flag release at the tag above (compared file by file when this package was assembled; `tests/test_vendor.py` checks the recorded SHA-256 sums). No computation was changed. Default scratch-directory names written in these modules are inherited verbatim from the flag release; the checks here do not use them. License: MIT.

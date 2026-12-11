@@ -1,0 +1,7 @@
+(0, 1, 2) {'orthogonal_on_m': True, 'J_sign': 1, 'omega_sign': 1, 'Psi_sign': 1, 'det_on_m': 1}
+(0, 2, 1) {'orthogonal_on_m': True, 'J_sign': -1, 'omega_sign': -1, 'Psi_sign': -1, 'det_on_m': -1}
+(1, 0, 2) {'orthogonal_on_m': True, 'J_sign': -1, 'omega_sign': -1, 'Psi_sign': -1, 'det_on_m': -1}
+(1, 2, 0) {'orthogonal_on_m': True, 'J_sign': 1, 'omega_sign': 1, 'Psi_sign': 1, 'det_on_m': 1}
+(2, 0, 1) {'orthogonal_on_m': True, 'J_sign': 1, 'omega_sign': 1, 'Psi_sign': 1, 'det_on_m': 1}
+(2, 1, 0) {'orthogonal_on_m': True, 'J_sign': -1, 'omega_sign': -1, 'Psi_sign': -1, 'det_on_m': -1}
+claim holds: True

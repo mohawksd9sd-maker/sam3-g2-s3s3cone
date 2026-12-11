@@ -1,0 +1,1 @@
+{'I0_dd0': True, 'I1_hodge_eq_cas_minus_S': True, 'I2_S_minus_JSJ_eq_-4': True, 'I3_Sminus_sq': True, 'control_wrong_constant_fails': True, 'control_without_JddJ_fails': True}

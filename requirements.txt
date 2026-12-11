@@ -1,0 +1,6 @@
+# Versions used to run the full test suite on 11 Dec 2026 (Python 3.13.5)
+numpy==2.5.5
+scipy==1.18.1
+sympy==1.14.0
+mpmath==1.3.0
+pytest==9.2.0

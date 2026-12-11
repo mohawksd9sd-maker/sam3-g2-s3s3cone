@@ -1,0 +1,46 @@
+{
+  "title": "SAM-3: G₂ S³×S³-Cone Deformations — the first mode and its formal expansion to all orders",
+  "version": "1.0.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Dykes, Shawn Lee"
+    }
+  ],
+  "description": "<p>For the G₂ cone over the homogeneous nearly Kähler S³×S³ = SU(2)³/ΔSU(2), we determine the genuine indicial roots of the linearised torsion-free equations at every rate λ > 0 and use them to study the formal expansion at the tip. For every SU(2)³ sector we prove that the genuine indicial roots at λ > 0 are exactly the roots of (λ+3)(λ+4) = Casimir, with multiplicity n₂ − 2n₁; that the identity rows of the all-orders framework of the SAM-3 flag-cone release keep constant rank; and that every root is semisimple. Consequences: within the framework of this release (SU(2)³-isotypic sectors, formal expansion, λ > 0) there is no genuine rate-1 mode on this cone (it would need a sum of integers to equal 40/3); the lowest genuine mode has the irrational rate λ₁ = (−7+√97)/2 ≈ 1.424429, with multiplicity 1 in each sector of the S₃-orbit of (2,2,0); and the formal expansion seeded by this mode is non-resonant at every order, so it continues to all orders without logarithmic terms. The computational inputs are exact operator identities verified by computer algebra with the rate as a free symbol, each with a control that must fail; numerical pencil checks at integer rates, at the predicted roots and at the seed levels agree with the predictions in every sector computed.</p><p>The repository contains the write-up, the working notes, the code, the stored results and the tests. All results concern a formal expansion at the tip; convergence is open, rates λ ≤ 0 are not treated, and no complete G₂ metric, conically singular G₂ manifold or gluing is constructed or claimed. A negative or unfinished check means only \"not found within the framework tested\".</p>",
+  "keywords": [
+    "G2 manifolds",
+    "nearly Kähler",
+    "conical singularities",
+    "deformation theory",
+    "S3 x S3",
+    "SAM-3"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "10.5281/zenodo.25094187",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "relation": "isSupplementTo",
+      "identifier": "10.5281/zenodo.25108131",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "relation": "references",
+      "identifier": "https://github.com/mohawksd9sd-maker/sam3-g2-flagcone",
+      "scheme": "url"
+    },
+    {
+      "relation": "references",
+      "identifier": "https://github.com/mohawksd9sd-maker/sam3-g2-cp3cone",
+      "scheme": "url"
+    }
+  ]
+}

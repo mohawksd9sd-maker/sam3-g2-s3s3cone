@@ -1,0 +1,6 @@
+work/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+results/*_rerun.json

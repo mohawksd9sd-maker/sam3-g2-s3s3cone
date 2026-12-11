@@ -1,0 +1,49 @@
+{
+ "label": "SAM-3 S3S3-05",
+ "originator": "Shawn Dykes",
+ "perms": {
+  "(0, 1, 2)": {
+   "orthogonal_on_m": true,
+   "J_sign": 1,
+   "omega_sign": 1,
+   "Psi_sign": 1,
+   "det_on_m": 1
+  },
+  "(0, 2, 1)": {
+   "orthogonal_on_m": true,
+   "J_sign": -1,
+   "omega_sign": -1,
+   "Psi_sign": -1,
+   "det_on_m": -1
+  },
+  "(1, 0, 2)": {
+   "orthogonal_on_m": true,
+   "J_sign": -1,
+   "omega_sign": -1,
+   "Psi_sign": -1,
+   "det_on_m": -1
+  },
+  "(1, 2, 0)": {
+   "orthogonal_on_m": true,
+   "J_sign": 1,
+   "omega_sign": 1,
+   "Psi_sign": 1,
+   "det_on_m": 1
+  },
+  "(2, 0, 1)": {
+   "orthogonal_on_m": true,
+   "J_sign": 1,
+   "omega_sign": 1,
+   "Psi_sign": 1,
+   "det_on_m": 1
+  },
+  "(2, 1, 0)": {
+   "orthogonal_on_m": true,
+   "J_sign": -1,
+   "omega_sign": -1,
+   "Psi_sign": -1,
+   "det_on_m": -1
+  }
+ },
+ "claim_holds": true
+}

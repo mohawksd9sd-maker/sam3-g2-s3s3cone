@@ -1,0 +1,14 @@
+{
+ "label": "SAM-3 S3S3-01",
+ "J_sign": -1,
+ "originator": "Shawn Dykes",
+ "identities": {
+  "I0_dd0": true,
+  "I1_hodge_eq_cas_minus_S": true,
+  "I2_S_minus_JSJ_eq_-4": true,
+  "I3_Sminus_sq": true,
+  "control_wrong_constant_fails": true,
+  "control_without_JddJ_fails": true
+ },
+ "alpha_normalisation": "1"
+}
