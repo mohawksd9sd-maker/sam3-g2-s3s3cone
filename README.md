@@ -24,14 +24,14 @@ Full table with the test that backs each line: `docs/08_status.md`.
 - Seed levels jλ₁, j = 1..6, in all 56 sectors within the size bound that the S₃-orbit seed reaches by level 6 (43 carry forms; 258 sector–rate pairs): the only non-zero excess is the seed itself, (2,2,0) at j = 1; the 12 sectors with dim > 400 are not computed (doc 07 §3).
 
 **Open** [O]
-- Convergence of the formal series; existence of any G₂ manifold modelled on C(S³×S³) with this leading term.
+- Convergence of the formal series; existence of any G₂ manifold modelled on C(S³×S³) with this leading term. Phase 4 (doc 11, added in 1.1.0) computes the nonlinear recursion to order 23, where the worst-case small-divisor amplification does not appear, and reduces the Route B existence argument to three open lemmas (A, NB, K); convergence is still open.
 - Seeds that mix modes of different rates, integer-rate seeds (e.g. the k = 5 mode in (4,4,0)), rates λ ≤ 0.
 - Seed-level numerics in the 12 sectors with dim > 400 (doc 07 §3). Expert review is welcome (doc 10).
 
 ## Contents
 | path | what |
 |---|---|
-| `docs/` (01–10) | the write-up, in reading order; `docs/PROVENANCE.md` maps each doc to the working notes, code and results |
+| `docs/` (01–11) | the write-up, in reading order (doc 11, with `docs/11_phase4_convergence_route_b.pdf`, is the Phase 4 convergence study added in 1.1.0); `docs/PROVENANCE.md` maps each doc to the working notes, code and results |
 | `docs/09_audit.md` | audit by the author (not an external referee report): re-runs, controls, code-hygiene review |
 | `notes/` | working notes S3S3_01–S3S3_04 (historical record; the docs are the checked version) |
 | `checks/`, `results/` | check code with JSON outputs and logs |

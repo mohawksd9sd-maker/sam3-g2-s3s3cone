@@ -5,7 +5,7 @@
 **What is not claimed.** No complete G₂ metric, no conically singular G₂ manifold and no gluing construction is constructed or claimed. The result concerns the **formal** expansion of one deformation mode at the tip of the cone, within the log-polynomial framework of [FlagRelease, doc 06].
 
 **Open [O].**
-1. **Convergence** of the formal series φ_C + tη₁ + Σ t^j η_j, and whether a torsion-free G₂ structure near the tip has this expansion.
+1. **Convergence** of the formal series φ_C + tη₁ + Σ t^j η_j, and whether a torsion-free G₂ structure near the tip has this expansion. Doc 11 (Phase 4, numerical) computes the nonlinear recursion to order 23 and reduces the Route B existence argument to three open lemmas (A, NB, K); it does not settle convergence.
 2. **Rates λ ≤ 0** are not treated (not needed for the expansion).
 3. **Other seeds.** Seeds mixing modes of different rates, and integer seeds such as the k = 5 mode in (4,4,0), whose expansion can meet resonances (doc 05 §4).
 4. **Numerical coverage.** Seed-level numerics cover all 56 sectors of the seed set within the size bound (doc 07 §3); the other 12 sectors (dim > 400) are covered by the proof only.

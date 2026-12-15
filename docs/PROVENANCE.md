@@ -12,5 +12,6 @@
 | 08 status | all | — | — |
 | 09 audit | — | `tests/` | — |
 | 10 limitations | — | — | — |
+| 11 Phase 4: nonlinear recursion, Route B (1.1.0) | — (working record of 12 Dec 2026) | not included (numbers quoted from logs) | — |
 
 The notes are the working record (dated 11 Dec 2026) and keep their own numbering; `docs/` rewrites them. Where a note and a doc differ, the doc is the checked version.

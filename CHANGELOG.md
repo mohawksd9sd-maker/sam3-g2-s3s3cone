@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 — 15 Dec 2026
+Convergence follow-up (Shawn Dykes, SAM-3). No change to the results of 1.0.0.
+- New doc 11 (with a typeset PDF copy): Phase 4 numerical study of the K-invariant nonlinear recursion of the λ₁-seeded expansion, computed to order N = 23. The worst-case small-divisor amplification does not appear in the actual coefficients; the formal series is not shown to converge or to diverge.
+- Route B (weighted Mellin resolvent and fixed point) is reduced to three open lemmas: A (uniform large-Casimir resolvent bound), NB (nonlinear admissibility with a cutoff) and K (explicit product constant). Convergence remains open.
+- The Phase 4 numbers are quoted from the computation logs; the Phase 4 scripts are not included and are not re-run by the tests. README, docs 08, 10, PROVENANCE, CITATION.cff and .zenodo.json updated.
+
 ## 1.0.0 — 11 Dec 2026
 First release (Shawn Dykes, SAM-3).
 - Theorems R, H, S on C(S³×S³) for every SU(2)³ sector and every λ > 0 (docs 03, 04); H_i off the γ-roots without input (K) (doc 04 §3).

@@ -5,8 +5,8 @@ authors:
   - family-names: Dykes
     given-names: Shawn Lee
 type: software
-date-released: 2026-12-11
-version: "1.0.0"
+date-released: 2026-12-15
+version: "1.1.0"
 license:
   - CC-BY-4.0
   - MIT
@@ -30,6 +30,11 @@ abstract: >-
   tests. All results concern a formal expansion at the tip; convergence is open, rates λ ≤ 0 are
   not treated, and no complete G₂ metric, conically singular G₂ manifold or gluing is constructed
   or claimed. A negative or unfinished check means only "not found within the framework tested".
+
+  Version 1.1.0 adds a Phase 4 numerical study (doc 11): the nonlinear recursion of the λ₁-seeded
+  expansion computed to order 23, where the worst-case small-divisor amplification does not
+  appear, and a reduction of the Route B existence argument to three open lemmas (A, NB, K).
+  Convergence of the formal series remains open.
 keywords:
   - G2 manifolds
   - nearly Kähler

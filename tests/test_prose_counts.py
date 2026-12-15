@@ -160,7 +160,7 @@ def test_citation_abstract_equals_zenodo_description():
     desc = z["description"].replace("</p><p>", "\n\n").replace("<p>", "").replace("</p>", "")
     norm = lambda s: re.sub(r"[ \t]+", " ", re.sub(r"(?<!\n)\n(?!\n)", " ", s)).strip()
     assert norm(c["abstract"]) == norm(desc)
-    assert c["title"] == z["title"] and z["version"] == c["version"] == "1.0.0"
+    assert c["title"] == z["title"] and z["version"] == c["version"] == "1.1.0"
     assert z["creators"] == [{"name": "Dykes, Shawn Lee"}] and z["license"] == "cc-by-4.0"
     rel = {(r["relation"], r["identifier"]) for r in z["related_identifiers"]}
     assert ("isSupplementTo", "10.5281/zenodo.25094187") in rel and ("isSupplementTo", "10.5281/zenodo.25108131") in rel

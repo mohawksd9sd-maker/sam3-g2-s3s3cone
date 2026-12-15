@@ -22,6 +22,6 @@
 | 16 | Seed levels j = 1..6 in all 56 sectors of the seed set within the size bound (43 computed, 13 with no equivariant forms) | C | doc 07 §3 | `tests/test_stored_results.py`, `tests/test_pencil_rerun.py` |
 | 17 | Seed levels in the 12 sectors of the seed set with dim > 400 | O (not computed; covered by row 12) | doc 07 §3 | — |
 | 18 | Seeds mixing different rates; integer seeds (e.g. k = 5 in (4,4,0)) | O | doc 05 §4 | — |
-| 19 | Convergence of the formal series | **O** | doc 10 | — |
+| 19 | Convergence of the formal series | **O** (Phase 4 numerics to order 23 and Route B reduction to Lemmas A, NB, K: doc 11) | docs 10, 11 | — |
 | 20 | Rates λ ≤ 0 | **O** (not needed) | doc 10 | — |
 | 21 | Existence of a complete or conically singular G₂ manifold with this leading term; gluing | **O** (not claimed) | doc 10 | — |
