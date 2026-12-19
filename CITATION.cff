@@ -5,8 +5,8 @@ authors:
   - family-names: Dykes
     given-names: Shawn Lee
 type: software
-date-released: 2026-12-15
-version: "1.1.0"
+date-released: 2026-12-18
+version: "1.2.0"
 license:
   - CC-BY-4.0
   - MIT
@@ -35,6 +35,19 @@ abstract: >-
   expansion computed to order 23, where the worst-case small-divisor amplification does not
   appear, and a reduction of the Route B existence argument to three open lemmas (A, NB, K).
   Convergence of the formal series remains open.
+
+  Version 1.2.0 adds the comprehensive convergence document (doc 12), covering the Phases
+  1–5 numerical evidence through order N = 60 and the Phase 11 computer-assisted proof
+  package (included under phase11/). Theorem A establishes, for every |t| < t_* with
+  certified radii t_* = 1.692848×10⁻²³ (sharp) and 7.570645×10⁻²⁴ (conservative), a unique
+  K-invariant torsion-free G₂ structure on the truncated cone (0, 1] × (S³×S³) with the
+  boundary condition ω₇ = 0 at r = 1, depending real-analytically on t. Theorem B proves
+  exact all-sectors indicial completeness in exact rational arithmetic. The truncated-cone
+  solutions match the formal series only up to smooth decaying boundary-data modes, so
+  convergence of the original pure-power-law formal series ∑ t^N r^(Nλ₁) u_N remains open.
+  The box-covering bounds are evaluated in IEEE-754 float64 with wide margins, not in
+  directed-rounding interval arithmetic or a formal proof assistant.
+
 keywords:
   - G2 manifolds
   - nearly Kähler

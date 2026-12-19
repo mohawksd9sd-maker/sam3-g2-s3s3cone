@@ -1,0 +1,28 @@
+=== 1. ALL-SECTORS (a >= 2, tau in R) LEMMA A ===
+  N_rig(2.40)   = 9.972847 (32+88 continuous boxes)
+  N_rig(2*lam1) = 9.678908 (32+75 continuous boxes)
+
+=== 2. ALL-SECTORS (a >= 0, tau in R) COERCIVITY (POINCARE + H^1_beta) & C_part ===
+  ev_min_rig = 39.524383 => C_P_rig = 0.159062 (3677+607 boxes)
+  H^1_beta c1_rig = 0.600011 (for ALL even a >= 0, ALL tau in R!)
+  C_part_rig = 1.249984 (4424+1069 boxes)
+
+=== 3. ALL-SECTORS (a = 0..500 DIRECT + CAUCHY-CONTOUR TAIL FOR ALL a > 500 TO INF) C_bl_psi(4) ===
+  Finite a=0..500 (251 sectors): max_bl_finite=1.05238, worst_adm=1.41e-12, worst_res=5.33e-13
+  Tail ALL a > 500 (to inf): dC_eps=0.01218, dP11=0.17694, P11_inv_hi=3.0954
+  ==> ALL-SECTORS C_bl_psi_all_rig = 293.358801 (ZERO ad-hoc padding!)
+
+==> UNCONDITIONAL ALL-SECTORS BVP NORM: N_BVP_all(4) = 40245.1645 (ZERO padding!)
+
+=== 4. EXACT NON-SAMPLED NONLINEAR & FULL IBP FIRST-DERIVATIVE CONSTANTS ===
+[3b] EXACT SYMBOLIC ALL-SECTORS indicial completeness: M*G===0 (True/True), det G_a[(5,6,7),:]=4 * c_a, det S_0=3 * (lam + 3)^2, |P_2(24+x)|^2 all_pos=True (exact_rem_zero=True, bridge_err=9.23e-16)
+[4b] EXACT H^4 Banach-algebra majorant (ALL 0th..4th derivs + weight derivs): C_H4_Q=757650.11, C_H4_Lip=2145771.54 on X<=0.005
+[7b] Analytical ALL-SECTORS Bochner Delta_1(a)===diag(c_a, c_a+4): cross=1.71e-13, ca_err=1.89e-14, const_evs=[-9.691582902221983e-28, 4.00000000000009]
+  min_detB >= 0.89781, C_Q_rig = 916.4500, L_pi7_rig = 410.2030
+  Full IBP first-derivative constants: C_nabla_w = 5.515080, 2|beta|*C_P = 1.590624, C_nabla_3 = 12.0000
+
+=== 5. FINAL CERTIFIED EXISTENCE & ANALYTICITY RADII (BOTH SHARP 1x AND CONSERVATIVE sqrt(5)x) ===
+  [sharp_op_1x] t_0=1.692848e-23, t_pt=2.598359e-11, t_energy=5.945299e-10 ==> t_*=1.692848e-23
+  [conservative_frob_sqrt5x] t_0=7.570645e-24, t_pt=1.162022e-11, t_energy=2.658818e-10 ==> t_*=7.570645e-24
+
+Saved phase11_certified_constants.json in 10.60s

@@ -31,10 +31,11 @@ Full table with the test that backs each line: `docs/08_status.md`.
 ## Contents
 | path | what |
 |---|---|
-| `docs/` (01–11) | the write-up, in reading order (doc 11, with `docs/11_phase4_convergence_route_b.pdf`, is the Phase 4 convergence study added in 1.1.0); `docs/PROVENANCE.md` maps each doc to the working notes, code and results |
+| `docs/` (01–12) | the write-up, in reading order (doc 11, with `docs/11_phase4_convergence_route_b.pdf`, is the Phase 4 convergence study added in 1.1.0; doc 12 is the comprehensive convergence document added in 1.2.0); `docs/PROVENANCE.md` maps each doc to the working notes, code and results |
 | `docs/09_audit.md` | audit by the author (not an external referee report): re-runs, controls, code-hygiene review |
 | `notes/` | working notes S3S3_01–S3S3_04 (historical record; the docs are the checked version) |
 | `checks/`, `results/` | check code with JSON outputs and logs |
+| `phase11/` | Phase 11 proof package for doc 12 (report, certification and verification scripts, logs, certified constants, SHA-256 checksums), added in 1.2.0 |
 | `vendor/` | the earlier SAM-3 modules that `checks/` imports, byte-identical to the flag release (see `vendor/README.md`) |
 | `tests/` | pytest suite reproducing the stated results |
 | `references.bib` | references |

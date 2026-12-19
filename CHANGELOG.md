@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 — 18 Dec 2026
+Convergence document (Shawn Dykes, SAM-3). No change to the results of 1.0.0 and 1.1.0.
+- New doc 12 (docs/12_convergence_comprehensive_proof.md): comprehensive convergence document with the Phases 1–5 numerical evidence (nonlinear recursion to order N = 60) and the Phase 11 truncated-cone existence proof.
+- Theorem A: for |t| < t_* (certified radii 1.692848×10⁻²³ sharp, 7.570645×10⁻²⁴ conservative) the truncated cone (0, 1] × (S³×S³) carries a unique K-invariant torsion-free G₂ structure with ω₇ = 0 at r = 1, real-analytic in t.
+- Theorem B: exact symbolic all-sectors indicial completeness, in exact rational arithmetic.
+- Phase 11 proof package added under phase11/ (report, certification and verification scripts, logs, certified constants, checksums).
+- Convergence of the original pure-power-law formal series remains open. The box-covering bounds use IEEE-754 float64 with wide margins, not interval arithmetic or a formal proof assistant. README, CHANGELOG, CITATION.cff and .zenodo.json updated.
+
 ## 1.1.0 — 15 Dec 2026
 Convergence follow-up (Shawn Dykes, SAM-3). No change to the results of 1.0.0.
 - New doc 11 (with a typeset PDF copy): Phase 4 numerical study of the K-invariant nonlinear recursion of the λ₁-seeded expansion, computed to order N = 23. The worst-case small-divisor amplification does not appear in the actual coefficients; the formal series is not shown to converge or to diverge.

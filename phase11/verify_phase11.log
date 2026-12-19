@@ -1,0 +1,22 @@
+[HYG  PASS] H01_standalone_zero_certify_imports: certify_phase11 imports=0
+[HYG  PASS] H02_zero_rng_calls_all_scripts: ast_rng_nodes=0
+[HYG  PASS] H03_zero_polyfit_scipy_or_qr_pivoting: forbidden_ast_nodes=0
+[HYG  PASS] H04_zero_workspace_paths_all_package_files: hits=0
+[HYG  PASS] H05_report_clean_no_stale_phase_refs_and_open_label: exists=True, stale_refs=0, open_label=True
+[MATH PASS] M01_exact_dk_closed_form: max_rel_err=2.94e-13 across a=2..500
+[MATH PASS] M02_lemmaA_all_sectors_240: ind=9.980523 vs cert=9.972847
+[MATH PASS] M03_lemmaA_all_sectors_2lam1: ind=9.974015 vs cert=9.678908
+[MATH PASS] M04_coercivity_all_sectors_all_tau: ev_min=39.5244, C_P=0.159062, c1=0.600011
+[MATH PASS] M05_C_part_all_sectors_all_tau: C_part_ind=1.249984 vs cert=1.249984
+[MATH PASS] M06_bl_finite_251_sectors_including_a0: a=0 ok (dS=1.62e-15), 251 sectors 3+3=True, max_bl_fin=1.05239, adm=1.41e-12, res=5.33e-13
+[MATH PASS] M07_bl_cauchy_contour_tail_all_a_gt_500: dP11=0.17231, C_bl_tail_ind=277.4895 vs cert=293.3588
+[MATH PASS] M08_seeley_and_unconditional_N_BVP_all: C_ext(4)=127.439761, N_BVP_ind=38224.99 vs cert=40245.16
+[MATH PASS] M09_lemmaK_combined_basis_1x_and_sqrt5x: gram_err=2.66e-15, op/(a+1)=1.000000, frob/(a+1)=2.236068
+[MATH PASS] M10_exact_H4_banach_algebra_and_nonlinear_bounds: min_detB>=0.89781, C_H4_Q=757650.11, C_H4_Lip=2145771.54, L_pi7=410.2030
+[MATH PASS] M11_analytical_all_sectors_bochner_and_ibp_constant: a=0 dim1=0, all a>=2: cross=7.84e-12, ca_err=3.29e-14, const_evs=[0.0, 4.0], C_nabla_w=5.515080
+[MATH PASS] M12_exact_symbolic_all_sectors_indicial_completeness_liouville: exact_Q_proof=True, bridge=9.40e-16, |P2(24+x)|^2_coeffs=['8493465600', '1981808640', '182845440', '8355840', '189440', '5120/3'], liou=49208.2, sd=True
+[MATH PASS] M13_full_H4_contraction_positivity_ibp:sharp_op_1x: t_*=1.6928e-23, H4_smap=0.3186, H4_lip=0.4512, X_alg=3.26e-15<=0.005, ||u||_inf=1.60e-18, ibp=1.42e-14<<1
+[MATH PASS] M14_full_H4_contraction_positivity_ibp:conservative_frob_sqrt5x: t_*=7.5706e-24, H4_smap=0.3186, H4_lip=0.4512, X_alg=3.26e-15<=0.005, ||u||_inf=1.60e-18, ibp=1.42e-14<<1
+
+PURE MATHEMATICAL CHECKS: 14, PASSED: 14, FAILED: 0
+HYGIENE CHECKS:           5, PASSED: 5, FAILED: 0
