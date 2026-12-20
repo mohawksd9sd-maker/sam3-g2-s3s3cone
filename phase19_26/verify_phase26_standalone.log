@@ -1,0 +1,44 @@
+============================================================================
+PART 1 (Item 4): Exact Diagonal +-1 Conjugation Identity for Theorem 1
+============================================================================
+  [PASS] Unique harmonic m in {0,1,2} & exact C_k(s1,s2) conjugation of D3, D4, Tp, G  (max err = 1.15e-81)
+
+============================================================================
+PART 2 (Item 1): Proposition 3 Algebraic Proofs (c_B == sqrt(2) & L_{0,blk}^+)
+============================================================================
+  [PASS] Exact rotated-basis Gram matrix H_rot = 3 f0 f0^H + 2 f2 f2^H + 3 q q^H  (||H_rot - exact|| = 1.18e-15)
+  [PASS] Exact closed-form left-null u2(a,lam) of D4 & exact 3 singular values of B0|W_rem  (max ||D4^H u2||/||u2||=2.08e-14, max |sv - exact|=8.88e-16 -> c_B == sqrt(2))
+  [PASS] Constant-matrix Bianchi B0 D4 Tp = -K_B D3 with ||K_B||_2 = 2 (exact sv = {2,2,2})  (max Bianchi err=8.57e-14, sv(K_B) err=5.88e-16)
+  [PASS] Exact identity (I-Q5)D4 Tp D3^+ = -(B0|W_rem)^{-1} K_B P4 & ||M_cross||_2 <= 2/sqrt(3) < sqrt(2)  (ker leak=1.17e-13, id err=1.21e-15, max||M_cross||_2=1.154701)
+  [PASS] Uniform Courant-Fischer bound sigma_j(L_{0,blk}) >= (1/sqrt(3)) sigma_j(L_0^{G_2}) (sharp sqrt(3/7))  (min ratio=0.667450 >= sqrt(3/7)=0.654654 > 1/sqrt(3)=0.577350, a=0 ratio=1.000000)
+
+============================================================================
+PART 3 (Item 2): Discrete Symmetry sigma & True 2D (U,Theta) Pullback (D3 & D4)
+============================================================================
+  [PASS] Involution sigma = diag(+1,+1,-1,-1,+1,+1,-1) isolates 11-dim SUB3 & commutes with d, Tp, Pi_blk, x1  (dim(-1)=11, dim(+1)=8, max comm err=3.81e-15)
+  [PASS] 11-dim sigma-anti-invariant subspace forces g_{0,5;1,2,3,4,6}=0 identically (vs 8-dim leak)  (11-dim off-blk=0.00e+00, 8-dim leak=3.15e-02, X_center in g2 & comm sigma=0.0e+00)
+  [PASS] True 2D (U,Theta) isothermal pullback: exact g_iso, pole isotropy, nonzero dA/dU  (iso_err=6.66e-16, pole_err=1.53e-05, ||dA3/dU||_max=1.5093)
+  [PASS] 2D remainder ||R1_D3|| and ||R1_D4|| strictly O(1) across a = 10..80  (D3=[0.71654, 0.72741, 0.73041, 0.731, 0.73121], D4=[0.78114, 0.79275, 0.79594, 0.79656, 0.79678])
+  [PASS] 2D remainder ||R1_D3|| and ||R1_D4|| strictly O(1) (constant to 6 digits) across lam = 10..80  (D3=[0.727411, 0.727411, 0.727411, 0.727411], D4=[0.792755, 0.792755, 0.792755, 0.792755])
+
+============================================================================
+PART 4 (Item 3): Theorem 5 S^1-to-B_{R,s} Pullback Composition Bound
+============================================================================
+  [PASS] Exact norm identity sum_n |(a+1) c_n^(m)|^2 = a + 1 (m=0,1,2; even a = 0..500)  (max relative err=4.79e-16)
+  [PASS] Exact division e_a^(2) = sin^2(2*theta) q_a^(2) & ||q_a^(2)||_{A_0} < (1/6)(a+1)^3 (every even a = 2..500)  (max rel div err=1.53e-11, max ||q_a||/(a+1)^3=0.149070 < 1/6=0.166667, sqrt(5)/15=0.149071)
+    ||q_a^(2)||_{A_0}/(a+1)^3: a=2: 0.104757, a=4: 0.133866, a=10: 0.145980, a=40: 0.148849, a=80: 0.149014, a=100: 0.149035, a=180: 0.149060, a=200: 0.149062, a=300: 0.149067, a=500: 0.149070
+  [PASS] Full B_{R,s} pullback composition bound across m=0,1,2 & pole-preserving sin(2th)/sin(2Th)  (max ratios: m0=0.876, m1=2.608, m2=4.411, w/sin_ratio=0.948)
+
+========================================================================
+PART 5 (Addendum): Singular Orbits theta = 0, pi/2 Fixed & Split-Strip Cauchy Bound
+========================================================================
+  [PASS] 2D isothermal pullback fixes BOTH singular orbits Theta=0 and Theta=pi/2  (max |theta(0)|=0.00e+00, max |theta(pi/2)-pi/2|=0.00e+00, reflection oddness err=7.50e-17)
+  [PASS] sin(2 theta)/sin(2 Theta) holomorphic, bounded & nonvanishing at BOTH endpoints  (max |direct limit - d(theta)/d(Theta)|=1.09e-10, endpoint values in [1.001465, 1.217463], max interior ratio=1.080000)
+    U=0, Theta=0: sin-ratio limit=1.080000000, d(theta)/d(Theta)=1.080000000
+    U=0, Theta=pi/2: sin-ratio limit=1.080000000, d(theta)/d(Theta)=1.080000000
+  [PASS] Split-strip Cauchy bound ||d_theta f|| <= (3/(e dl)) ||f|| for partial_theta on s_k -> s_k' = s_k - delta_k/2  (max lhs/rhs=0.428008, split telescoping err=0.00e+00, (2+1/(e d))/(3/(e d)) max=0.559857)
+
+============================================================================
+Elapsed: 14.15 s
+ALL PHASE 26 STANDALONE CHECKS PASSED: True
+============================================================================

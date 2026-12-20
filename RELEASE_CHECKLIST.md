@@ -16,5 +16,5 @@
 | Vendored code byte-identical to the flag release | yes | yes (SHA-256 test) | ✔ |
 | Pinned environment | requirements.txt | requirements.txt | ✔ |
 | Licence, CITATION.cff, .zenodo.json, CHANGELOG | yes | yes | ✔ |
-| Clean-checkout test run | 89 passed | 28 passed, 0 skipped, 0 failed (fresh clone, fresh venv) | ✔ |
+| Clean-checkout test run | 89 passed | 31 passed, 0 skipped, 0 failed (fresh clone, fresh venv) | ✔ |
 | Content rules: standard language, no complete metric claimed, convergence open | yes | yes (README Scope, doc 01 §4, docs 10, 11) | ✔ |

@@ -13,5 +13,8 @@
 | 09 audit | — | `tests/` | — |
 | 10 limitations | — | — | — |
 | 11 Phase 4: nonlinear recursion, Route B (1.1.0) | — (working record of 12 Dec 2026) | not included (numbers quoted from logs) | — |
+| 12 Comprehensive convergence & Phase 11 proof (1.2.0) | — | `phase11/` | `phase11/` |
+| 13 Open Problem C: Phases 12–18 (1.3.0) | — | `phase12_18/verify_phase18_standalone.py`, `phase12_18/scripts/` | `phase12_18/verify_phase18_standalone.log`, `phase12_18/SHA256SUMS.txt` |
+| 14 Open Problem C resolved at κ = 1: Phases 19–26 (1.4.0) | — | `phase19_26/verify_phase26_standalone.py`, `phase19_26/scripts/` | `phase19_26/verify_phase26_standalone.log`, `phase19_26/SHA256SUMS.txt` |
 
 The notes are the working record (dated 11 Dec 2026) and keep their own numbering; `docs/` rewrites them. Where a note and a doc differ, the doc is the checked version.

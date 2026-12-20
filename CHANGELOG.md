@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.0 — 20 Dec 2026
+Resolution of Open Problem C at fixed κ = 1 (Phases 19–26, Shawn Dykes, SAM-3).
+- Added `docs/14_open_problem_c_phases19_to_26.md` and the reproducible verification package `phase19_26/` (`verify_phase26_standalone.py`, `verify_phase26_standalone.log`, `geom_80d.txt`, `pole_bracket_N86.txt`, archived Phase 19–25 scripts and C sources, all Phase 19–26 reports, and `SHA256SUMS.txt`).
+- **Open Problem C proved `[P]` at fixed κ = 1 (Theorem 5):** proves existence of a real-analytic torsion-free G₂ 3-form φ_∞ in the Z₂-symmetric 11-component subspace isolated by σ = diag(+1,+1,−1,−1,+1,+1,−1) on a nontrivial disk |τ| < R_* near the cone tip, matching the c_a ≡ 0 pure-power-law formal series to all orders.
+- Closed all four final analytical checklist items in Phase 26: Propositions 3A/3B exact polynomial operator identities (uniform Bianchi stability c_B = √2, explicit Courant–Fischer bound on ‖(L_{0,blk})^+‖₂ including exact a = 0 rank 4/5 with σ₃ = λ + 3 ≥ 3, tightened closedness threshold C_PW‖I − M_{4,k}‖ < 1/2), Proposition 2A discrete involution σ and singular-orbit-preserving 2D (U,Θ) isothermal pullback fixing θ = 0 and θ = π/2, and Lemma 2 exact cubic S¹-to-B_{R,s} composition bound (1/6)(a+1)³ (δ_k^{−4} strip loss, p = 19, verified across all even a = 2..500) with split-strip Cauchy bookkeeping.
+- Added `tests/test_phase19_26.py` (3 new tests: `phase19_26/SHA256SUMS.txt` integrity, isolated `verify_phase26_standalone.py` execution, and zero raw control bytes across v1.4.0 files), bringing the full suite to 31 tests.
+- Proof boundaries stated explicitly: no complete G₂ metric, compact conically singular G₂ manifold, or gluing construction is claimed; the finite-distance c_a = 0 singularities at τ₀ = +0.49154 and near τ_* ≈ −1.75 (Phases 14–18) remain unchanged, and all v1.0.0–v1.3.0 results remain untouched.
+- Updated `README.md`, `CITATION.cff`, `.zenodo.json`, `RELEASE_CHECKLIST.md`, `docs/PROVENANCE.md`, and `tests/test_prose_counts.py`.
+
 ## 1.3.0 — 19 Dec 2026
 Comprehensive Phases 12–18 investigation of Open Problem C (Shawn Dykes, SAM-3). No change to the results of 1.0.0–1.2.0.
 - New doc 13 (docs/13_open_problem_c_phases12_to_18.md and typeset PDF): full account of Phases 12–18 with strict [P]/[V]/[OPEN] ledger.

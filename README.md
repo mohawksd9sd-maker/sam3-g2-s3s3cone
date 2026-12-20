@@ -17,6 +17,7 @@ Full table with the test that backs each line: `docs/08_status.md`.
 - **Theorem S**: every genuine root at λ > 0 is semisimple (doc 04 §4).
 - Within the framework of this release (SU(2)³-isotypic sectors, formal expansion, λ > 0) there is **no genuine rate-1 mode** on C(S³×S³); the lowest genuine mode has rate λ₁ = (−7+√97)/2 ≈ 1.424429 in the S₃-orbit of (2,2,0), multiplicity 1 (doc 05).
 - **Main theorem**: the formal expansion seeded by a λ₁-mode is non-resonant at every order j ≥ 2 and continues to all orders without logarithmic terms (doc 01 §4, doc 05 §3).
+- **Open Problem C at fixed κ = 1 (v1.4.0, Phases 19–26, Theorem 5)**: local real-analytic convergence of the c_a ≡ 0 pure-power-law formal series for the full 35-component cohomogeneity-one torsion-free G₂ system on a nontrivial disk |τ| < R_* near the cone tip (doc 14, `phase19_26/`). No complete G₂ metric, compact conically singular G₂ manifold, or gluing is claimed.
 
 **Computed** [C] (numerical, with exact predictions to compare against)
 - Integer rates k = 1..6 in 93 sector entries (78 carry forms): excess = kernel jump = prediction; the only non-zero excess is (4,4,0) at k = 5 (doc 07 §1).
@@ -31,12 +32,14 @@ Full table with the test that backs each line: `docs/08_status.md`.
 ## Contents
 | path | what |
 |---|---|
-| `docs/` (01–13) | the write-up, in reading order (doc 11, with `docs/11_phase4_convergence_route_b.pdf`, is the Phase 4 convergence study added in 1.1.0; doc 12 is the comprehensive convergence document added in 1.2.0; doc 13, with `docs/13_open_problem_c_phases12_to_18.pdf`, is the Phases 12–18 investigation of Open Problem C added in 1.3.0); `docs/PROVENANCE.md` maps each doc to the working notes, code and results |
+| `docs/` (01–14) | the write-up, in reading order (doc 11, with `docs/11_phase4_convergence_route_b.pdf`, is the Phase 4 convergence study added in 1.1.0; doc 12 is the comprehensive convergence document added in 1.2.0; doc 13, with `docs/13_open_problem_c_phases12_to_18.pdf`, is the Phases 12–18 investigation of Open Problem C added in 1.3.0; doc 14 is the Phases 19–26 resolution of Open Problem C at fixed κ = 1 added in 1.4.0); `docs/PROVENANCE.md` maps each doc to the working notes, code and results |
 | `docs/09_audit.md` | audit by the author (not an external referee report): re-runs, controls, code-hygiene review |
 | `notes/` | working notes S3S3_01–S3S3_04 (historical record; the docs are the checked version) |
 | `checks/`, `results/` | check code with JSON outputs and logs |
 | `docs/13_open_problem_c_phases12_to_18.md` | Phases 12–18 investigation of Open Problem C (with typeset PDF) |
 | `phase12_18/` | Phases 12–18 verification package (`verify_phase18_standalone.py`, data, reports, `SHA256SUMS.txt`) |
+| `docs/14_open_problem_c_phases19_to_26.md` | Phases 19–26 resolution of Open Problem C at fixed κ = 1 (Theorem 5 `[P]`, added in 1.4.0) |
+| `phase19_26/` | Phases 19–26 verification package (`verify_phase26_standalone.py`, data, C sources, reports, `SHA256SUMS.txt`) |
 | `phase11/` | Phase 11 proof package for doc 12 (report, certification and verification scripts, logs, certified constants, SHA-256 checksums), added in 1.2.0 |
 | `vendor/` | the earlier SAM-3 modules that `checks/` imports, byte-identical to the flag release (see `vendor/README.md`) |
 | `tests/` | pytest suite reproducing the stated results |
@@ -49,7 +52,7 @@ Python 3.13 was used.
 ```
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-OMP_NUM_THREADS=2 .venv/bin/python -m pytest -q          # full test suite (28 tests)
+OMP_NUM_THREADS=2 .venv/bin/python -m pytest -q          # full test suite (31 tests)
 .venv/bin/python checks/s3s3_identity_Y.py               # identities (I0)-(I3), exact
 .venv/bin/python checks/s3s3_exact_lemmaR.py             # identities E0-E6 for Theorems R, H, S, exact
 .venv/bin/python checks/s3s3_reptheory.py                # Casimir, branching, n_k, gamma-roots, integer resonances, exact
