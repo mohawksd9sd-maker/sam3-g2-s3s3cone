@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.0 — 19 Dec 2026
+Comprehensive Phases 12–18 investigation of Open Problem C (Shawn Dykes, SAM-3). No change to the results of 1.0.0–1.2.0.
+- New doc 13 (docs/13_open_problem_c_phases12_to_18.md and typeset PDF): full account of Phases 12–18 with strict [P]/[V]/[OPEN] ledger.
+- Closed six convergence-proof routes for c_a ≡ 0: exact all-a residue law & bounded-step majorant obstruction [P], gauge/Hitchin-potential non-removal [P], O(ε⁻²) shrinking-strip obstruction & exact proof of β ∉ ℚα + ℚ [P], zero quadratic D²Θ algebraic cancellation [V], finite-distance singularities on both sides of c_a = 0 (τ₀ = +0.49154 curvature blow-up |Riem|² ~ ρ⁻⁴; τ_* ≈ -1.75 complementary B₁₁→0 collapse, retracting earlier unconverged τ < 0 claims) [V], and local Cartan–Kähler / infinite-codimension Lockhart–McOwen obstruction at r = 0 [P].
+- 64-digit quad-double recursion through N = 145 confirms zero Gevrey divergence (|s| < 0.0025) and survival of (79, 66), with first < 10⁻⁴ super-resonance at (4009, 3298) [V].
+- Positive geometric finding: turning on c₄, c₆ ≠ 0 via Zero-APS outer data eliminates the τ_* ≈ -1.75 collapse and opens a smooth, 7D Ricci-flat asymptotically conical G₂ end to τ = -100 (r = 25.36, |Riem|² ~ r⁻⁴) [V].
+- Phase 12–18 reproducible artifacts and master standalone verification script added under phase12_18/ with SHA256SUMS.txt.
+- Open Problem C remains [OPEN]. README, CHANGELOG, CITATION.cff, and .zenodo.json updated.
+
 ## 1.2.0 — 18 Dec 2026
 Convergence document (Shawn Dykes, SAM-3). No change to the results of 1.0.0 and 1.1.0.
 - New doc 12 (docs/12_convergence_comprehensive_proof.md): comprehensive convergence document with the Phases 1–5 numerical evidence (nonlinear recursion to order N = 60) and the Phase 11 truncated-cone existence proof.

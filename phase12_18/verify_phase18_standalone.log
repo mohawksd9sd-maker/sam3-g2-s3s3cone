@@ -1,0 +1,88 @@
+=== [PART 1a] Phase 17 Hadamard IVP Instability Diagnosis & Retraction [V] ===
+  Linearized 8x8 square PDE spectrum (always 2 gauge [0] + 5 decaying + 1 unique growing r_+(a)):
+    a= 2: (pos,zero,neg)=(1,2,5), r_+(a)=1.424429 (exact 1.424429)
+    a= 4: (pos,zero,neg)=(1,2,5), r_+(a)=5.000000 (exact 5.000000)
+    a= 6: (pos,zero,neg)=(1,2,5), r_+(a)=8.510412 (exact 8.510412)
+    a= 8: (pos,zero,neg)=(1,2,5), r_+(a)=12.000000 (exact 12.000000)
+    a=10: (pos,zero,neg)=(1,2,5), r_+(a)=15.480253 (exact 15.480253)
+    a=12: (pos,zero,neg)=(1,2,5), r_+(a)=18.955512 (exact 18.955512)
+    a=14: (pos,zero,neg)=(1,2,5), r_+(a)=22.427784 (exact 22.427784)
+  Phase 17 IVP (a10_ds02) at tau=-1.45:
+    1e-8 perturbation in a=10 at tau=-0.30 amplifies by 2.275e+06x at tau=-1.45 (Hadamard ill-posed!)
+    Unperturbed ||r_10|| explodes 254,633x (from 3.852e-06 to 0.9808)
+    Dropped 2 Bianchi e3 rows grow to 0.5203; d_4 y grows to 0.1635
+    Corrupted B_11(-1.45) = 0.61546 (vs 1.1463 true -> RETRACTED past tau ~ -1.10)
+
+=== [PART 1b] 110-Digit Mobius w-Pade [50/50]..[65/65] on sing_N145_metric.txt [V] ===
+  tau=-0.80: B11=[50:1.31757, 55:1.31757, 60:1.31757, 65:1.31757] | B66[65]=0.56300, g11[65]=1.46236
+  tau=-1.00: B11=[50:1.32345, 55:1.32343, 60:1.32342, 65:1.32341] | B66[65]=0.54648, g11[65]=1.48242
+  tau=-1.20: B11=[50:1.30526, 55:1.30480, 60:1.30445, 65:1.30430] | B66[65]=0.59570, g11[65]=1.42432
+  tau=-1.40: B11=[50:1.21541, 55:1.21029, 60:1.20562, 65:1.20307] | B66[65]=0.72942, g11[65]=1.25379
+  tau=-1.45: B11=[50:1.16766, 55:1.15911, 60:1.15096, 65:1.14633] | B66[65]=0.76586, g11[65]=1.19164
+  tau=-1.50: B11=[50:1.10327, 55:1.08942, 60:1.07563, 65:1.06752] | B66[65]=0.79151, g11[65]=1.12108
+  tau=-1.60: B11=[50:0.90554, 55:0.87188, 60:0.83564, 65:0.81282] | B66[65]=0.75042, g11[65]=0.94765
+  tau=-1.70: B11=[50:0.57493, 55:0.50013, 60:0.41376, 65:0.35594] | B66[65]=0.40144, g11[65]=0.70113
+  B_11(pole)=0 root tau_*: [50]=-1.80719, [55]=-1.78549, [60]=-1.76415, [65]=-1.75182 (r_*=1.4823)
+  Proper geodesic distance (full 7x7 B [65/65]): L(-1.45) = 1.32131, L(tau_*) = 1.55176 (FINITE)
+
+=== [PART 1c] Well-Posed Elliptic 2-Point BVP on [-0.30, -1.60] [V] ===
+  BVP a_max= 8 (M=32): Nwt=2.6e-12 | tau=-1.45: B11=1.22121 (drop=7.15e-02) | tau=-1.60: B11=0.90956 (drop=2.07e-01)
+  BVP a_max=10 (M=32): Nwt=2.6e-12 | tau=-1.45: B11=1.16930 (drop=3.09e-01) | tau=-1.60: B11=0.57804 (drop=5.45e-01)
+  BVP a_max=12 (M=32): Nwt=4.0e-12 | tau=-1.45: B11=1.18761 (drop=3.18e-01) | tau=-1.60: B11=0.66632 (drop=5.18e-01)
+  BVP a_max=14 (M=48): Nwt=7.4e-12 | tau=-1.45: B11=1.20371 (drop=5.67e-02) | tau=-1.60: B11=0.77397 (drop=3.05e-01)
+  Cross-check a_max=14 BVP vs 110d [65/65] w-Pade: rel diff at -1.45 = 5.01%, at -1.60 = 4.78% (down from 59%!)
+  Elliptic BVP right-BC perturbation (+0.05 in a=10 at -1.60, Nwt=3.5e-12): ||dr_10|| damps 1,308,908x inward (1.890e-02 -> 1.444e-08)
+
+=== [PART 2] Track A: Local Geometric Existence Near the Cone Tip [P] + [V] ===
+  Indicial roots r_+(a) for a=2..20: 2:1.4244, 4:5.0000, 6:8.5104, 8:12.0000, 10:15.4803, 12:18.9555, 14:22.4278, 16:25.8981, 18:29.3672, 20:32.8352
+  Lockhart-McOwen Fredholm index jump: -1 per even sector a >= 4 crossed by weight nu -> c_a=0 for all a>=4 has INFINITE codimension [P].
+  Zero-APS BVP on [-0.30, -1.00] (Nwt=4.7e-12, drop=1.70e-03): generic O(1) induced c_a:
+    c_4=+0.7581, c_6=-1.2386, c_8=-0.3661, c_10=+1.1370
+
+=== [PART 3a] Track B.1: c_4, c_6 != 0 Opens Complete 7D Ricci-Flat AC G2 End [V] ===
+  tau_R=   -1.6 (r= 1.39): Nwt=4.0e-12, c4=+0.4821, c6=-0.5937 | g00=1.0934, g11=1.5951, g66=0.5430 | drop=1.04e-03
+  tau_R=   -2.5 (r= 1.90): Nwt=2.4e-12, c4=+0.3375, c6=-0.2248 | g00=1.1215, g11=1.7055, g66=0.4808 | drop=7.07e-04
+  tau_R=   -5.0 (r= 3.10): Nwt=2.6e-12, c4=+0.2248, c6=+0.0776 | g00=1.1575, g11=1.8567, g66=0.4046 | drop=4.90e-03
+  tau_R=  -10.0 (r= 5.04): Nwt=1.7e-12, c4=+0.1750, c6=+0.2144 | g00=1.1792, g11=1.9726, g66=0.3530 | drop=1.86e-02
+  tau_R=  -25.0 (r= 9.58): Nwt=2.7e-12, c4=+0.1477, c6=+0.2889 | g00=1.1905, g11=2.0717, g66=0.3132 | drop=5.44e-02
+  tau_R=  -50.0 (r=15.59): Nwt=1.4e-12, c4=+0.1391, c6=+0.3107 | g00=1.1926, g11=2.1150, g66=0.2970 | drop=8.61e-02
+  tau_R= -100.0 (r=25.36): Nwt=1.5e-12, c4=+0.1352, c6=+0.3192 | g00=1.1929, g11=2.1404, g66=0.2879 | drop=1.12e-01
+  7D Ricci-flatness & O(r^-4) AC curvature scaling along tau_R = -100 (a_max = 10):
+    tau=  -1.0 (r= 1.00): |Riem|^2= 4.440e+01, r^4*|Riem|^2= 44.402, |Ric|^2/|Riem|^2=1.87e-08
+    tau=  -2.0 (r= 1.63): |Riem|^2= 7.534e+00, r^4*|Riem|^2= 52.764, |Ric|^2/|Riem|^2=1.75e-08
+    tau=  -5.0 (r= 3.10): |Riem|^2= 6.477e-01, r^4*|Riem|^2= 59.452, |Ric|^2/|Riem|^2=7.24e-07
+    tau= -10.0 (r= 5.04): |Riem|^2= 9.883e-02, r^4*|Riem|^2= 63.537, |Ric|^2/|Riem|^2=4.97e-06
+    tau= -25.0 (r= 9.58): |Riem|^2= 8.107e-03, r^4*|Riem|^2= 68.313, |Ric|^2/|Riem|^2=1.69e-05
+    tau= -50.0 (r=15.59): |Riem|^2= 1.202e-03, r^4*|Riem|^2= 70.910, |Ric|^2/|Riem|^2=2.06e-05
+    tau= -80.0 (r=21.68): |Riem|^2= 3.361e-04, r^4*|Riem|^2= 74.231, |Ric|^2/|Riem|^2=1.42e-05
+  Mode-truncation convergence of AC end at tau_R = -25.0 (M = 36):
+    a_max= 6: c4=+0.14599, c6=+0.26264 | g00=1.15822, g11=2.08061, g66=0.31396 | r^4|Riem|^2(-10)=65.095, Ric/Riem=3.39e-04, drop=1.84e-01
+    a_max= 8: c4=+0.14754, c6=+0.28976 | g00=1.18732, g11=2.07374, g66=0.31286 | r^4|Riem|^2(-10)=64.416, Ric/Riem=5.22e-06, drop=8.99e-02
+    a_max=10: c4=+0.14769, c6=+0.28888 | g00=1.19045, g11=2.07166, g66=0.31319 | r^4|Riem|^2(-10)=64.484, Ric/Riem=4.09e-06, drop=5.44e-02
+
+=== [PART 3b] Track B.2: Gevrey-s Growth & Deeper-Resonance Audit [V] ===
+  Gevrey fit [LG ] (N=40..145): s=+0.000031, R=0.49163802 | s=0: R=0.49155528, alpha=-0.9947
+  Gevrey fit [B11] (N=40..145): s=-0.001507, R=0.48765905 | s=0: R=0.49166986, alpha=-2.6096
+  Gevrey fit [B66] (N=40..145): s=+0.000756, R=0.49327127 | s=0: R=0.49124939, alpha=-2.5793
+  Singularity-subtracted w-series Cauchy root |c_k^{(w)}(B11)|^{1/k}:
+    k= 20: |c_k|^(1/k) = 1.059923
+    k= 40: |c_k|^(1/k) = 1.189578
+    k= 60: |c_k|^(1/k) = 1.204677
+    k= 80: |c_k|^(1/k) = 1.264172
+    k=100: |c_k|^(1/k) = 1.297782
+    k=120: |c_k|^(1/k) = 1.310545
+    k=130: |c_k|^(1/k) = 1.309313
+  All close resonances |N*lam1 - r_+(a)| < 0.15 in N <= 100 (from full_N100_modes.txt):
+    N=  6, a= 6: Delta=+0.03616, sqrt(c_a)/|Delta|=  331.8 | norm*tau0^N=5.534e-02 (ratio to N+-1 = 1.074)
+    N= 23, a=20: Delta=-0.07338, sqrt(c_a)/|Delta|=  495.1 | norm*tau0^N=1.939e-05 (ratio to N+-1 = 0.909)
+    N= 28, a=24: Delta=+0.11450, sqrt(c_a)/|Delta|=  377.9 | norm*tau0^N=1.510e-06 (ratio to N+-1 = 0.876)
+    N= 40, a=34: Delta=-0.12194, sqrt(c_a)/|Delta|=  497.0 | norm*tau0^N=3.472e-09 (ratio to N+-1 = 0.956)
+    N= 45, a=38: Delta=+0.06968, sqrt(c_a)/|Delta|=  969.1 | norm*tau0^N=2.416e-10 (ratio to N+-1 = 0.656)
+    N= 62, a=52: Delta=+0.03088, sqrt(c_a)/|Delta|= 2972.4 | norm*tau0^N=1.186e-12 (ratio to N+-1 = 0.990)
+    N= 79, a=66: Delta=-0.00567, sqrt(c_a)/|Delta|=20458.4 | norm*tau0^N=1.198e-15 (ratio to N+-1 = 0.889)
+    N= 96, a=80: Delta=-0.04114, sqrt(c_a)/|Delta|= 3410.0 | norm*tau0^N=1.838e-18 (ratio to N+-1 = 0.891)
+  Deepest N<=100 resonance: (N=79, a=66), |Delta|=0.005672 (zero blowup)
+  First Minkowski super-resonance (N<=5000): (N=4009, a=3298), |Delta|=9.016610e-05, sqrt(c_a)/|Delta|=6.34e+07
+  Open Problem C status: [OPEN] (N <= 145 shows zero Gevrey divergence, but cannot rule out N ~ 4009 super-resonance breakdown)
+
+ALL PHASE 18 STANDALONE CHECKS PASSED: True (elapsed 227.8s)
